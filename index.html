@@ -1,52 +1,109 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Alerta de Segurança</title>
+<title>Alerta Educativo</title>
 <style>
+* {
+  box-sizing: border-box;
+}
 body {
-  background: #15171d;
+  margin: 0;
+  background: #191b1f;
   color: white;
-  font-family: Arial;
-  text-align: center;
-  padding: 30px 15px;
+  font-family: Arial, sans-serif;
 }
-.container {
-  background: #252a36;
-  padding: 30px 20px;
-  border-radius: 20px;
-  max-width: 450px;
+header {
+  background: #23252b;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-bottom: 1px solid #383a40;
+}
+.logo {
+  background: white;
+  color: #222;
+  font-weight: bold;
+  padding: 10px;
+  transform: rotate(-5deg);
+}
+main {
+  max-width: 650px;
   margin: 50px auto;
+  padding: 20px;
 }
-h1 { color: #ff5964; }
-button {
-  background: #079cf0;
-  color: white;
-  border: 0;
-  padding: 18px;
-  width: 100%;
+.card {
+  background: #272a31;
+  padding: 30px;
   border-radius: 12px;
-  font-size: 18px;
+  border: 1px solid #41444c;
+  text-align: center;
 }
-#mensagem {
-  color: #65e6a1;
-  margin-top: 20px;
+.warning {
+  color: #ff5555;
+  font-size: 45px;
+}
+h1 {
+  font-size: 27px;
+}
+p {
+  color: #c5c6ca;
+  line-height: 1.6;
+}
+button {
+  background: #e53935;
+  color: white;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+footer {
+  text-align: center;
+  color: #888;
+  margin-top: 30px;
+  font-size: 12px;
 }
 </style>
 </head>
 <body>
-<div class="container">
-<h1>⚠️ Alerta de Segurança</h1>
-<p>Esta é uma simulação educativa sobre links falsos relacionados ao Roblox.</p>
-<button onclick="verificar()">Verificar segurança</button>
-<div id="mensagem"></div>
-</div>
-<script>
-function verificar() {
-document.getElementById("mensagem").innerHTML =
-"✅ Demonstração concluída! Nunca informe sua senha em links suspeitos.";
-}
-</script>
+
+<header>
+  <div class="logo">R</div>
+  <strong>ALERTA EDUCATIVO</strong>
+</header>
+
+<main>
+  <div class="card">
+    <div class="warning">⚠</div>
+    <h1>ATENÇÃO!</h1>
+    <p>
+      Esta é uma demonstração educativa
+      sobre segurança na internet.
+    </p>
+    <p>
+      Antes de clicar em links recebidos,
+      confira o endereço e tenha cuidado
+      com páginas suspeitas.
+    </p>
+    <button onclick="alert('Dica: nunca compartilhe sua senha!')">
+      APRENDER SOBRE SEGURANÇA
+    </button>
+    <p>
+      Demonstração independente.
+      Não é uma página oficial do Roblox.
+    </p>
+  </div>
+
+  <footer>
+    Projeto educativo de segurança digital
+  </footer>
+</main>
+
 </body>
 </html>
