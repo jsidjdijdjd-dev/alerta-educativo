@@ -4,106 +4,116 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Alerta Educativo</title>
+<title>Laboratório de Segurança</title>
+
 <style>
 * {
   box-sizing: border-box;
 }
+
 body {
   margin: 0;
-  background: #191b1f;
+  min-height: 100vh;
+  background: #111216;
   color: white;
   font-family: Arial, sans-serif;
-}
-header {
-  background: #23252b;
-  padding: 20px;
   display: flex;
   align-items: center;
-  gap: 15px;
-  border-bottom: 1px solid #383a40;
+  justify-content: center;
 }
-.logo {
-  background: white;
-  color: #222;
-  font-weight: bold;
-  padding: 10px;
-  transform: rotate(-5deg);
-}
-main {
-  max-width: 650px;
-  margin: 50px auto;
-  padding: 20px;
-}
+
 .card {
-  background: #272a31;
-  padding: 30px;
-  border-radius: 12px;
-  border: 1px solid #41444c;
+  width: 90%;
+  max-width: 370px;
+  padding: 25px;
+  background: #24262d;
+  border-radius: 14px;
   text-align: center;
 }
-.warning {
-  color: #ff5555;
-  font-size: 45px;
+
+.notice {
+  background: #493b16;
+  color: #ffe39a;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 13px;
 }
-h1 {
-  font-size: 27px;
-}
-p {
-  color: #c5c6ca;
-  line-height: 1.6;
-}
-button {
-  background: #e53935;
-  color: white;
-  border: none;
-  padding: 14px 22px;
-  border-radius: 7px;
-  font-weight: bold;
-  cursor: pointer;
+
+input {
+  width: 100%;
+  padding: 15px;
   margin-top: 15px;
+  border: 1px solid #555;
+  border-radius: 7px;
+  background: #343741;
+  color: white;
+  font-size: 16px;
 }
-footer {
-  text-align: center;
-  color: #888;
-  margin-top: 30px;
-  font-size: 12px;
+
+button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 7px;
+  background: #426bfa;
+  color: white;
+  font-size: 16px;
+}
+
+#resultado {
+  margin-top: 18px;
+  font-size: 14px;
 }
 </style>
 </head>
+
 <body>
 
-<header>
-  <div class="logo">R</div>
-  <strong>ALERTA EDUCATIVO</strong>
-</header>
+<div class="card">
 
-<main>
-  <div class="card">
-    <div class="warning">⚠</div>
-    <h1>ATENÇÃO!</h1>
-    <p>
-      Esta é uma demonstração educativa
-      sobre segurança na internet.
-    </p>
-    <p>
-      Antes de clicar em links recebidos,
-      confira o endereço e tenha cuidado
-      com páginas suspeitas.
-    </p>
-    <button onclick="alert('Dica: nunca compartilhe sua senha!')">
-      APRENDER SOBRE SEGURANÇA
-    </button>
-    <p>
-      Demonstração independente.
-      Não é uma página oficial do Roblox.
-    </p>
-  </div>
+<h2>Laboratório de Segurança</h2>
 
-  <footer>
-    Projeto educativo de segurança digital
-  </footer>
-</main>
+<div class="notice">
+  SIMULAÇÃO EDUCATIVA — NÃO É O ROBLOX OFICIAL.
+  Use somente a senha fictícia indicada.
+</div>
+
+<h3>Teste de senha</h3>
+
+<input
+  id="senha"
+  type="password"
+  placeholder="Digite teste12345"
+  autocomplete="off"
+>
+
+<button onclick="testarSenha()">
+  Testar demonstração
+</button>
+
+<p id="resultado"></p>
+
+</div>
+
+<script>
+function testarSenha() {
+  const campo = document.getElementById("senha");
+  const resultado = document.getElementById("resultado");
+
+  const senhaTeste = campo.value === "teste12345";
+
+  if (senhaTeste) {
+    resultado.textContent =
+      "Teste concluído! A senha fictícia foi reconhecida.";
+  } else {
+    resultado.textContent =
+      "Use somente a senha fictícia teste12345.";
+  }
+
+  campo.value = "";
+}
+</script>
 
 </body>
 </html>
