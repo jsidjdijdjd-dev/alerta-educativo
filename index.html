@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alerta de Segurança</title>
+<style>
+body {
+  background: #15171d;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  padding: 30px 15px;
+}
+.container {
+  background: #252a36;
+  padding: 30px 20px;
+  border-radius: 20px;
+  max-width: 450px;
+  margin: 50px auto;
+}
+h1 { color: #ff5964; }
+button {
+  background: #079cf0;
+  color: white;
+  border: 0;
+  padding: 18px;
+  width: 100%;
+  border-radius: 12px;
+  font-size: 18px;
+}
+#mensagem {
+  color: #65e6a1;
+  margin-top: 20px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>⚠️ Alerta de Segurança</h1>
+<p>Esta é uma simulação educativa sobre links falsos relacionados ao Roblox.</p>
+<button onclick="verificar()">Verificar segurança</button>
+<div id="mensagem"></div>
+</div>
+<script>
+function verificar() {
+document.getElementById("mensagem").innerHTML =
+"✅ Demonstração concluída! Nunca informe sua senha em links suspeitos.";
+}
+</script>
+</body>
+</html>
